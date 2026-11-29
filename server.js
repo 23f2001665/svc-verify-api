@@ -1,0 +1,1 @@
+const http = require("http"); http.createServer((req, res) => { res.setHeader("Access-Control-Allow-Origin", "*"); res.setHeader("Content-Type", "application/json"); if (req.url.split("?")[0] === "/verify") { res.end(JSON.stringify({ code: "svc-c153d4d79a" })); } else { res.end(JSON.stringify({ ok: true })); } }).listen(process.env.PORT || 8000, "0.0.0.0");
